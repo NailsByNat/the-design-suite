@@ -29,10 +29,10 @@ const portfolioSites = [
   {
     name:     "Selph Made",
     category: "Streetwear & Apparel",
-    desc:     "Bold, industrial-style clothing brand site with shop, story & contact sections.",
-    url:      "https://selph-made.vercel.app",
-    color:    "#F2EFE7",
-    accent:   "#B98A2F",
+    desc:     "Streetwear brand site with the logo falling like Matrix code, a scrolling purple logo strip, shop & story sections.",
+    url:      "https://selph-made-concept.vercel.app",
+    color:    "#141316",
+    accent:   "#C9B3F0",
     emoji:    "👕",
   },
   {
@@ -66,7 +66,7 @@ const portfolioSites = [
     name:     "Kayla's Kreations",
     category: "E-Commerce Boutique",
     desc:     "Online boutique for fashion, accessories & electronics, with shop, cart & contact pages.",
-    url:      "https://kaylas-kreations.github.io/Kaylas-kreations/",
+    url:      "https://kaylas-kreations.vercel.app",
     color:    "#F5F0FF",
     accent:   "#9B6ED4",
     emoji:    "🛍️",
