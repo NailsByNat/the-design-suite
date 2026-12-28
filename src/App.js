@@ -332,9 +332,9 @@ export default function TheDesignSuite() {
           <div style={{ position:"relative", minHeight:"90vh", display:"flex", alignItems:"center", overflow:"hidden", padding:"clamp(60px,8vw,100px) clamp(16px,5vw,64px)" }}>
             {/* background texture */}
             <div style={{ position:"absolute", inset:0, background:`radial-gradient(ellipse at 70% 50%, ${C.champagne}50 0%, transparent 60%)` }} />
-            <div style={{ position:"absolute", top:0, right:0, width:"45%", height:"100%", background:`linear-gradient(160deg,${C.warm}60,transparent)`, borderLeft:`1px solid ${C.border}` }} />
+            <div className="hero-watermark" style={{ position:"absolute", top:0, right:0, width:"45%", height:"100%", background:`linear-gradient(160deg,${C.warm}60,transparent)`, borderLeft:`1px solid ${C.border}` }} />
             {/* decorative script watermark */}
-            <div style={{ position:"absolute", right:-20, top:"50%", transform:"translateY(-50%) rotate(90deg)", fontFamily:"'Cormorant Garamond',serif", fontSize:"clamp(60px,12vw,160px)", fontWeight:300, fontStyle:"italic", color:C.champagne, opacity:.4, letterSpacing:8, userSelect:"none", whiteSpace:"nowrap" }}>
+            <div className="hero-watermark" style={{ position:"absolute", right:-20, top:"50%", transform:"translateY(-50%) rotate(90deg)", fontFamily:"'Cormorant Garamond',serif", fontSize:"clamp(60px,12vw,160px)", fontWeight:300, fontStyle:"italic", color:C.champagne, opacity:.4, letterSpacing:8, userSelect:"none", whiteSpace:"nowrap" }}>
               The Design Suite
             </div>
 
