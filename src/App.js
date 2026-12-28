@@ -18,6 +18,15 @@ const C = {
 // ── LIVE SITE CAROUSEL ───────────────────────────────────
 const portfolioSites = [
   {
+    name:     "Bohannon Financial",
+    category: "Tax & Financial Services",
+    desc:     "Tax software business site with rotating headlines, package pricing pop-ups, a demo request form, client intake, and a Buy Now page.",
+    url:      "https://bohannon-financial.vercel.app",
+    color:    "#2F2F33",
+    accent:   "#D4AF5F",
+    emoji:    "💼",
+  },
+  {
     name:     "Push Dreams Exotic",
     category: "Luxury Car Rentals",
     desc:     "Exotic car rental site with live availability checking, booking flow & conflict-free scheduling.",
